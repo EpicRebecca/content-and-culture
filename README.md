@@ -1,8 +1,12 @@
-# 📚 Content & Culture
+<img src="./content.png" alt="Content & Culture" width="100%">
 
-*Curated by Rebecca Orlov, founder of Epic Playdate.*
+<p align="center">
+  <em>Curated by Rebecca Orlov, founder of Epic Playdate.</em>
+</p>
 
-A growing collection of creative resources exploring storytelling, cultural intelligence, audience behavior, content creation and digital publishing. For creative minds, not just coders.
+<p align="center">
+  A growing collection of creative resources exploring storytelling, cultural intelligence, audience behavior, content creation and digital publishing. For creative minds, not just coders.
+</p>
 
 ## Cultural Intelligence & Research
 
