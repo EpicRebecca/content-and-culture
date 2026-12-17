@@ -24,6 +24,7 @@
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) — AI voice generation, transcription and dubbing.
 - [Hyperframes](https://github.com/heygen-com/hyperframes) — AI-assisted video creation and editing.
 - [Remotion](https://github.com/remotion-dev/remotion) — Programmatic video and motion storytelling.
+- [AutoClip](https://github.com/zhouxiaoka/autoclip) — Find highlights in longer videos and turn them into short clips.
 
 ## Publishing & Distribution
 
